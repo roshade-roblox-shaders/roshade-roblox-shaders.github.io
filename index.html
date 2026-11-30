@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RoShade Roblox Shaders Download | ReShade Preset Installer for Windows</title>
+
+<meta name="description" content="Download RoShade for Roblox. Open-source installer that applies ReShade presets and shader packs to the Roblox client on Windows. Visual enhancement without manual setup.">
+
+<meta name="keywords" content="RoShade, RoShade Roblox, RoShade Shaders, RoShade Download, Roblox ReShade, Roblox Shader Installer, RoShade Windows, Roshade Presets">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="RoShade Roblox Shaders">
+<meta name="theme-color" content="#0a0a14">
+<meta name="google-site-verification" content="vvsUB1d8eTWeiZpattI-kX8cWSgs_U5B8dqjaX50AxM" />
+
+<link rel="canonical" href="https://roshade-roblox-shaders.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="RoShade Roblox Shaders Download">
+<meta property="og:description" content="Open-source ReShade preset installer for Roblox. Visual enhancement on Windows.">
+<meta property="og:url" content="https://roshade-roblox-shaders.github.io/">
+<meta property="og:image" content="https://roshade-roblox-shaders.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RoShade Roblox Shaders Download">
+<meta name="twitter:description" content="ReShade presets and shader packs for Roblox, installed automatically.">
+<meta name="twitter:image" content="https://roshade-roblox-shaders.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"RoShade",
+  "applicationCategory":"GameApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"RoShade is an open-source installation package that applies ReShade presets and shaders to the Roblox client on Windows.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://roshade-roblox-shaders.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#0a0a14;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#6366f135,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#8b5cf635,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(10,10,20,.8);
+  border-bottom:1px solid rgba(99,102,241,.15);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#818cf8,#a78bfa);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}.nav-links a{
+  text-decoration:none;
+  color:#c7d2fe;
+  font-weight:500;
+  transition:.3s;
+}.nav-links a:hover{
+  color:#ffffff;
+}.download-btn{
+  background:linear-gradient(135deg,#4f46e5,#7c3aed);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(79,70,229,.35);
+}.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}.gradient{
+  background:linear-gradient(to right,#818cf8,#a78bfa);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}.primary{
+  background:linear-gradient(135deg,#4f46e5,#7c3aed);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(79,70,229,.35);
+}.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}.btn:hover{
+  transform:translateY(-4px);
+}.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(99,102,241,.15);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#6366f1;
+}.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+  background:linear-gradient(to right,#818cf8,#a78bfa);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}.stat-card p{
+  color:#94a3b8;
+  font-size:0.9rem;
+}
+
+section{
+  padding:100px 0;
+}.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(99,102,241,.15);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}.feature:hover{
+  transform:translateY(-5px);
+  border-color:#8b5cf6;
+}.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+  color:#c7d2fe;
+}.feature p{
+  color:#cbd5e1;
+}.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(99,102,241,.15);
+  border-radius:24px;
+  padding:35px;
+}.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:rgba(99,102,241,.15);
+}.step h3{
+  margin-bottom:12px;
+  font-size:1.1rem;
+  color:#c7d2fe;
+}.step p{
+  color:#cbd5e1;
+  font-size:0.95rem;
+}.faq{
+  max-width:900px;
+  margin:auto;
+}.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(99,102,241,.15);
+}.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#c7d2fe;
+}.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}.faq-item.active.faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(99,102,241,.15);
+  text-align:center;
+  color:#64748b;
+}.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#4f46e5,#7c3aed);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(79,70,229,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){.hero h1{
+    font-size:3rem;
+  }.nav-links{
+    display:none;
+  }.section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+RoShade
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://a777.lt/hCcQZU" class="download-btn">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">RoShade</span><br>
+For Roblox
+</h1>
+
+<p>
+RoShade is a free and open-source installation package that makes it easy to correctly install ReShade presets and shaders to your Roblox directory. Instead of manually configuring ReShade, downloading individual shader files, and editing preset configurations, RoShade bundles everything into a single installer. It is designed for Windows users who want advanced visual effects in Roblox without the technical setup overhead.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://a777.lt/hCcQZU" class="btn primary">
+Download RoShade
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>ReShade</h3>
+<p>Preset Installer</p>
+</div>
+
+<div class="stat-card">
+<h3>Open Source</h3>
+<p>GitHub Repository</p>
+</div>
+
+<div class="stat-card">
+<h3>Presets</h3>
+<p>Bundled Shader Packs</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Windows 10 & 11 Support</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+RoShade Features
+</h2>
+
+<p class="section-sub">
+RoShade is not a shader itself. It is an installer and configuration tool that handles the entire ReShade setup process for Roblox, from downloading the correct ReShade version to placing presets in the right directory.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Automated ReShade Installation</h3>
+
+<p>
+RoShade installs ReShade and the required shader files to the correct Roblox directory automatically. You do not need to manually select the Roblox executable, choose a rendering API, or download individual.fx files. The installer handles the entire chain.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Bundled Preset Packs</h3>
+
+<p>
+The package includes pre-configured ReShade presets designed specifically for Roblox. These presets apply color grading, sharpening, ambient occlusion, and other post-processing effects. You can switch between presets or customize individual shader settings after installation.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Based on ReShade FX</h3>
+
+<p>
+RoShade uses ReShade, the industry-standard post-processing injector. ReShade presets for Roblox contain a predefined arrangement of shaders written in ReShade FX (based on HLSL) that change the appearance of pixels based on color and depth data. RoShade simply packages this workflow for convenience.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Open Source GitHub Project</h3>
+
+<p>
+The RoShade installer is hosted on GitHub under the bituq/Roshade repository. The source code is publicly available, and releases are published through the GitHub releases page. This transparency allows users to verify what the installer does.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Preset Customization</h3>
+
+<p>
+After installation, you can open the ReShade overlay in-game (typically with the Home key) to adjust shader settings. Performance mode can be disabled to access deeper customization options for almost every shader.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Lightweight Installer</h3>
+
+<p>
+RoShade itself is a small installation package. It does not bundle a large runtime or require additional dependencies beyond what ReShade needs. The installer downloads the necessary components during setup.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+What Is RoShade?
+</h2>
+
+<p class="section-sub">
+RoShade is a convenience tool for the ReShade ecosystem. It does not create shaders or presets of its own — it automates the process of installing ReShade and Roblox-specific presets so users can skip the manual configuration steps.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>ReShade Preset Installer</h3>
+
+<p>
+The project describes itself as "an installation package that makes it easy to correctly install Reshade presets and shaders to the Roblox directory". It handles the file placement and configuration that would otherwise require manual work.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Client-Side Only</h3>
+
+<p>
+RoShade and ReShade operate on the client side. They modify how your local game client renders frames but do not affect other players or the game server. The visual changes are only visible to you.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Separate From Roblox Updates</h3>
+
+<p>
+Roblox updates can occasionally break ReShade compatibility. When this happens, the ReShade installation may need to be updated or reinstalled. RoShade's installer can be re-run to restore functionality after a Roblox patch.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+How To Install RoShade
+</h2>
+
+<p class="section-sub">
+Installation is handled by the RoShade installer. You need a Windows PC, Roblox installed, and a few clicks.
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Verify The Source</h3>
+
+<p>
+The official RoShade project is on GitHub at bituq/Roshade. Download the latest release from the GitHub releases page. Avoid third-party mirrors or repackaged installers.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Download The Installer</h3>
+
+<p>
+Get the latest RoShade release for Windows. The installer is a small executable that will handle the ReShade and preset installation.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Run The Installer</h3>
+
+<p>
+Run the RoShade installer. It will guide you through the process of installing ReShade to your Roblox directory. Follow the on-screen prompts.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Launch Roblox & Customize</h3>
+
+<p>
+Start Roblox. Once in-game, press the Home key to open the ReShade overlay. Select a preset, adjust shader settings to your preference, and enjoy the enhanced visuals.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why RoShade Is Popular
+</h2>
+
+<p class="section-sub">
+RoShade fills a specific gap: it makes ReShade accessible to users who want visual enhancements but do not want to learn the manual installation process.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Removes Setup Friction</h3>
+
+<p>
+Manual ReShade installation involves downloading ReShade, selecting the correct executable, choosing a rendering API, downloading shader files, and configuring presets. RoShade automates all of this into a single installer.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Roblox-Specific Presets</h3>
+
+<p>
+Generic ReShade presets are not tuned for Roblox's visual style. RoShade's bundled presets are designed specifically for Roblox, so they work better out of the box than general-purpose shader configurations.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Open Source Transparency</h3>
+
+<p>
+The installer's source code is on GitHub, allowing users and security researchers to inspect what it does. This is a meaningful difference from closed-source "shader tools" that may bundle unwanted software.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Common RoShade Considerations
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Antivirus Flags</h3>
+
+<p>
+ReShade and similar injectors are sometimes flagged by antivirus software because they modify the rendering pipeline of another process. This is a common false positive for post-processing tools. However, always download from the official GitHub source to minimize risk.
+</p>
+
+</div>
+
+<div class="feature">
+
+<div class="feature">
+
+<h3>Account Risk (Uncertain)</h3>
+
+<p>
+It is unknown whether using Roblox shaders can result in a ban. The Roblox Wiki notes that there are no recorded cases of bans for shader usage, and Roblox has appeared to tolerate mods like the FPS Unlocker. However, some anti-cheat systems may treat shader software as exploits. Use at your own discretion.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Performance Impact</h3>
+
+<p>
+Shaders can affect in-game performance depending on how heavily they are applied. The Roblox Wiki recommends at least a GTX 1050 Ti or Radeon RX 570 for general shader usage. Lighter presets have less impact.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Is RoShade Safe?
+</h2>
+
+<p class="section-sub">
+The RoShade installer from its official GitHub repository is open-source and inspectable. However, the broader ReShade ecosystem has risks that users should understand.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Official Source Matters</h3>
+
+<p>
+The only verified RoShade source is the bituq/Roshade repository on GitHub. Other websites using the RoShade name should be treated with caution. Some domains claiming to offer RoShade have been flagged by security scanners as suspicious or newly registered.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>ReShade Is Legitimate</h3>
+
+<p>
+ReShade itself is a well-known, legitimate post-processing injector used across many games. When downloaded from the official ReShade website (reshade.me), it is safe to use.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>No Guarantees</h3>
+
+<p>
+RoShade is a third-party convenience tool. While the open-source code can be reviewed, no third-party software carries an absolute guarantee. Users should weigh the visual benefits against the uncertainties around account policy and compatibility.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+Is RoShade free?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes. RoShade is an open-source project available for free on GitHub. There are no paid tiers or premium versions.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+What is the difference between RoShade and ReShade?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+ReShade is the actual post-processing injector. RoShade is an installer that automates the process of installing ReShade and Roblox-specific presets. RoShade does not work without ReShade.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Can RoShade get me banned?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+The Roblox Wiki notes that there are no recorded cases of bans for shader usage, and Roblox has appeared to tolerate mods like the FPS Unlocker. However, it is unknown whether shaders could trigger enforcement, and some anti-cheat systems may treat shader software as exploits. There is no absolute guarantee.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does RoShade still work after Roblox updates?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Roblox updates can break ReShade compatibility. When this happens, you may need to re-run the RoShade installer or update ReShade to restore functionality. The project's GitHub releases page will have the latest version.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Disclaimer
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+RoShade is an independent open-source project hosted on GitHub at bituq/Roshade. This website is an informational resource and is not the official RoShade project page. For the official installer and documentation, visit the GitHub repository and its releases page.
+</p>
+
+<br>
+
+<p>
+Roblox is a registered trademark of Roblox Corporation. RoShade and ReShade are not affiliated with, endorsed by, or associated with Roblox Corporation. Users are responsible for how they use third-party software and for complying with Roblox's terms of service.
+</p>
+
+<br>
+
+<p>
+The information provided on this website is for informational purposes only. Compatibility, performance, and account policy outcomes may vary. Use third-party visual modification tools at your own discretion.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 RoShade Guide. Independent resource. Not affiliated with the RoShade developers or Roblox Corporation.
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://a777.lt/hCcQZU">
+Download RoShade
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
